@@ -54,6 +54,6 @@ Download the content from [swagger](https://editor.swagger.io) or [here](openapi
 
 Once the file has been saved and the project rebuilt there should be some .cs files created for you.
 
-![openapi-getting-started-project-1-9.png](openapi-getting-started-project-1-9.png)
+![openapi-getting-started-project-1-10.png](openapi-getting-started-project-1-1o.png)
 
 
