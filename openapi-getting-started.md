@@ -30,3 +30,10 @@ Add the following code snippet to the xml file
       <Exec Command="dotnet solidrpc-openapigen -openapi2code petstore.json" WorkingDirectory="$(ProjectDir)" />
     </Target>
 
+Save the project and open up the nuget command tool
+
+![openapi-getting-started-project-1-4.png](openapi-getting-started-project-1-4.png)
+
+Type "nuget restore" 
+
+![openapi-getting-started-project-1-5.png](openapi-getting-started-project-1-5.png)
