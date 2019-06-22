@@ -39,12 +39,20 @@ From the output we can see that the tool cannot be found.
 Open up the Nuget command tool and type "nuget restore" 
 
 ![openapi-getting-started-project-1-5.png](openapi-getting-started-project-1-5.png)
-![openapi-getting-started-project-1-5.png](openapi-getting-started-project-1-6.png)
+![openapi-getting-started-project-1-6.png](openapi-getting-started-project-1-6.png)
 
 After the tool has been successfully installed you should get a message about the missing json file.
 
-![openapi-getting-started-project-1-5.png](openapi-getting-started-project-1-6.png)
+![openapi-getting-started-project-1-7.png](openapi-getting-started-project-1-7.png)
 
-Lets download the missing file from [swagger](https://editor.swagger.io) or [here](openapi-getting-started-project-petstore.json). If you choose the swagger editor - click "File"->"Convert and save as json".
+Lets create the missing file and populate it with some data
 
-Copy the petstore.json file to the root of the project 
+![openapi-getting-started-project-1-8.png](openapi-getting-started-project-1-8.png)
+![openapi-getting-started-project-1-9.png](openapi-getting-started-project-1-9.png)
+
+Download the content from [swagger](https://editor.swagger.io) or [here](openapi-getting-started-project-petstore.json). If you choose the swagger editor - click "File"->"Convert and save as json".
+
+Once the file has been saved there should be some .cs files created for you.
+
+
+
