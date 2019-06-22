@@ -56,4 +56,26 @@ Once the file has been saved and the project rebuilt there should be some .cs fi
 
 ![openapi-getting-started-project-1-10.png](openapi-getting-started-project-1-10.png)
 
+## Project 2
+Now that we have a projecte that defines the contract we want to implement some logic behind it. We do this in a new project. Why? As you probably have noticed the contract project does not have any other dependencies except the selected runtime (.Net Standard). The logic will problably want to communicate with other contracts which creates a chain of dependencies that might become hard to maintain. If you want to use the types from the contract in lets say powershell, all you have to do is load the contract dll and you are up and runnning. No need to consider external dependencies since there are none.
+
+Now create the implementation project:
+
+![openapi-getting-started-project-2-1.png](openapi-getting-started-project-2-1.png)
+
+Remove the Class1.cs file since we do not need it
+
+Create a new folder named "Services" and put three classes there.
+
+ * Pet.cs
+ * Store.cs
+ * User.cs
+
+![openapi-getting-started-project-2-2.png](openapi-getting-started-project-2-2.png)
+
+Add a reference to the Petstore.Contracts project
+
+![openapi-getting-started-project-2-3.png](openapi-getting-started-project-2-3.png)
+![openapi-getting-started-project-2-4.png](openapi-getting-started-project-2-4.png)
+
 
