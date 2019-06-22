@@ -13,3 +13,20 @@ Project 4: Runs the implementations in an AspNet Core environment.
 Start VisualStudio and create a new .NetCore project.
 ![openapi-getting-started-project-1-1.png](openapi-getting-started-project-1-1.png)
 ![openapi-getting-started-project-1-2.png](openapi-getting-started-project-1-2.png)
+
+We do not need the "Class1.cs" file so we can delete it.
+
+Right click on the project and edit the .csproj file.
+
+![openapi-getting-started-project-1-3.png](openapi-getting-started-project-1-3.png)
+
+Add the following code snippet to the xml file
+
+    <ItemGroup>
+      <DotNetCliToolReference Include="SolidRpc.OpenApi.DotNetTool" Version="1.0.0-build012" />
+    </ItemGroup>
+
+    <Target Name="OpenApiGenerator" BeforeTargets="Compile">
+      <Exec Command="dotnet solidrpc-openapigen -swagger2code petstore.json" WorkingDirectory="$(ProjectDir)" />
+    </Target>
+
