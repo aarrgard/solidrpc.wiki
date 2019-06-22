@@ -12,3 +12,4 @@ Project 4: Runs the implementations in an AspNet Core environment.
 ## Project 1
 Start VisualStudio and create a new .NetCore project.
 ![openapi-getting-started-project-1-1.png](openapi-getting-started-project-1-1.png)
+![openapi-getting-started-project-1-2.png](openapi-getting-started-project-1-2.png)
