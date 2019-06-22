@@ -52,7 +52,8 @@ Lets create the missing file and populate it with some data
 
 Download the content from [swagger](https://editor.swagger.io) or [here](openapi-getting-started-project-petstore.json). If you choose the swagger editor - click "File"->"Convert and save as json".
 
-Once the file has been saved there should be some .cs files created for you.
+Once the file has been saved and the project rebuilt there should be some .cs files created for you.
 
+![openapi-getting-started-project-1-9.png](openapi-getting-started-project-1-9.png)
 
 
