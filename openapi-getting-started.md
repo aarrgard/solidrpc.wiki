@@ -30,10 +30,21 @@ Add the following code snippet to the xml file
       <Exec Command="dotnet solidrpc-openapigen -openapi2code petstore.json" WorkingDirectory="$(ProjectDir)" />
     </Target>
 
-Save the project and open up the nuget command tool
+Save the project and rebuild it. You should now get an error. Checking the output you might have to do a manual restore of the project to get the plugin to work:
 
 ![openapi-getting-started-project-1-4.png](openapi-getting-started-project-1-4.png)
 
-Type "nuget restore" 
+From the output we can see that the tool cannot be found.
+
+Open up the Nuget command tool and type "nuget restore" 
 
 ![openapi-getting-started-project-1-5.png](openapi-getting-started-project-1-5.png)
+![openapi-getting-started-project-1-5.png](openapi-getting-started-project-1-6.png)
+
+After the tool has been successfully installed you should get a message about the missing json file.
+
+![openapi-getting-started-project-1-5.png](openapi-getting-started-project-1-6.png)
+
+Lets download the missing file from [swagger](https://editor.swagger.io) or [here](openapi-getting-started-project-petstore.json). If you choose the swagger editor - click "File"->"Convert and save as json".
+
+Copy the petstore.json file to the root of the project 
