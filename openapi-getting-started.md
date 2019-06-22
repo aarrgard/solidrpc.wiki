@@ -23,10 +23,10 @@ Right click on the project and edit the .csproj file.
 Add the following code snippet to the xml file
 
     <ItemGroup>
-      <DotNetCliToolReference Include="SolidRpc.OpenApi.DotNetTool" Version="1.0.0-build012" />
+      <DotNetCliToolReference Include="SolidRpc.OpenApi.DotNetTool" Version="1.0.0-build013" />
     </ItemGroup>
 
     <Target Name="OpenApiGenerator" BeforeTargets="Compile">
-      <Exec Command="dotnet solidrpc-openapigen -swagger2code petstore.json" WorkingDirectory="$(ProjectDir)" />
+      <Exec Command="dotnet solidrpc-openapigen -openapi2code petstore.json" WorkingDirectory="$(ProjectDir)" />
     </Target>
 
