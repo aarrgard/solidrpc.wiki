@@ -1,7 +1,7 @@
 # SolidRpc
 
-The SolidRpc project uses the middleware infrastructure in the [SolidProxy](https://github.com/aarrgard/solidproxy/wiki) project to enable rpc calls from interfaces.
-
+The SolidRpc project uses the middleware infrastructure in the [SolidProxy](https://github.com/aarrgard/solidproxy/wiki) project to enable rpc calls from interfaces. It is becomming more and more popular to use the [openapi/swagger](https://swagger.io/resources/open-api/) to define the interfaces used in applications today. The solidrpc project has has support for binding the openapi spec on to interfaces at both client and server. Have a look at the [openapi getting started](../openapi-getting-started)
+ 
 # Usecase 1
 Lets say that you have a web service described in a swagger spec. We can then expose that service by defining the interfaces and types sent to and received from this service as POCOs. The generated dll does not need any external dependences. By placing the swagger spec and another file that maps the interface functions on to the correct swagger invocation we can create the bindings at runtime when the IoC container is configured.
 
