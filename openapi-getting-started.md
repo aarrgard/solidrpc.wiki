@@ -16,12 +16,16 @@ Start VisualStudio and create a new .NetCore project.
 
 We do not need the "Class1.cs" file so we can delete it.
 
+Before we modify the csproj file we need to create the json file that the tool will use.
+
+![openapi-getting-started-project-1-8.png](openapi-getting-started-project-1-8.png)
+![openapi-getting-started-project-1-9.png](openapi-getting-started-project-1-9.png)
+
 Right click on the project and edit the .csproj file.
 
 ![openapi-getting-started-project-1-3.png](openapi-getting-started-project-1-3.png)
 
 Add the following code snippet to the xml file
-
 
     <PropertyGroup>
       <DocumentationFile>$(AssemblyName).xml</DocumentationFile>
@@ -51,14 +55,9 @@ Open up the Nuget command tool and type "nuget restore"
 ![openapi-getting-started-project-1-5.png](openapi-getting-started-project-1-5.png)
 ![openapi-getting-started-project-1-6.png](openapi-getting-started-project-1-6.png)
 
-After the tool has been successfully installed you should get a message about the missing json file.
+After the tool has been successfully installed you should get a message about the missing(empty) json file.
 
 ![openapi-getting-started-project-1-7.png](openapi-getting-started-project-1-7.png)
-
-Lets create the missing file and populate it with some data
-
-![openapi-getting-started-project-1-8.png](openapi-getting-started-project-1-8.png)
-![openapi-getting-started-project-1-9.png](openapi-getting-started-project-1-9.png)
 
 Download the content from [swagger](https://editor.swagger.io) or [here](openapi-getting-started-project-petstore.json). If you choose the swagger editor - click "File"->"Convert and save as json".
 
