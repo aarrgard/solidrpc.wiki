@@ -21,6 +21,8 @@ Before we modify the csproj file we need to create the json file that the tool w
 ![openapi-getting-started-project-1-8.png](openapi-getting-started-project-1-8.png)
 ![openapi-getting-started-project-1-9.png](openapi-getting-started-project-1-9.png)
 
+Add the new "Petstore.Contracts.json" file to the project
+
 Right click on the project and edit the .csproj file.
 
 ![openapi-getting-started-project-1-3.png](openapi-getting-started-project-1-3.png)
