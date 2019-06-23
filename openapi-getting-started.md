@@ -22,12 +22,22 @@ Right click on the project and edit the .csproj file.
 
 Add the following code snippet to the xml file
 
+
+    <PropertyGroup>
+      <DocumentationFile>$(AssemblyName).xml</DocumentationFile>
+    </PropertyGroup>
+
     <ItemGroup>
-      <DotNetCliToolReference Include="SolidRpc.OpenApi.DotNetTool" Version="1.0.0-build013" />
+      <EmbeddedResource Include="$(AssemblyName).json" />
+      <EmbeddedResource Include="$(AssemblyName).xml" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <DotNetCliToolReference Include="SolidRpc.OpenApi.DotNetTool" Version="1.0.0-build014" />
     </ItemGroup>
 
     <Target Name="OpenApiGenerator" BeforeTargets="Compile">
-      <Exec Command="dotnet solidrpc-openapigen -openapi2code petstore.json" WorkingDirectory="$(ProjectDir)" />
+      <Exec Command="dotnet solidrpc-openapigen -openapi2code $(AssemblyName).json" WorkingDirectory="$(ProjectDir)" />
     </Target>
 
 Save the project and rebuild it. You should now get an error. Checking the output you might have to do a manual restore of the project to get the plugin to work:
