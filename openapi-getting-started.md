@@ -5,7 +5,7 @@ Project 1: Configures the interfaces from a swagger file.
 
 Project 2: Implements the interfaces
 
-Project 3: Tests the interfaces an implementations
+Project 3: Tests the interfaces and implementations
 
 Project 4: Runs the implementations in an AspNet Core environment.
 
