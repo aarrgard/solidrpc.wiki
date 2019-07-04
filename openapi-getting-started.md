@@ -102,3 +102,38 @@ Let each of the classes Pet, Store and User implement theire respective contract
 
 Use the quick tool to implement all the missing methods.
 
+In this tutorial we will only be implementing the _GetPetById_ method. Locate it in the _Pet_ class and add the following code:
+
+    public Task<Contracts.Types.Pet> GetPetById(long petId, CancellationToken cancellationToken = default(CancellationToken))
+    {
+        if (petId < 0 || petId > 10000) throw new Petstore.Contracts.Types.Services.Pet.GetPetById.InvalidIDSuppliedException();
+        if (petId != 4711) throw new Petstore.Contracts.Types.Services.Pet.GetPetById.PetNotFoundException();
+        return Task.FromResult(new Contracts.Types.Pet()
+        {
+            Id = petId,
+            Name = "George",
+            Tags = new Contracts.Types.Tag[] 
+            {
+                new Contracts.Types.Tag()
+                {
+                    Id = 1,
+                    Name = "Dog"
+                }
+            },
+            Category = new Contracts.Types.Category()
+            {
+                Id = 2,
+                Name = "Dog"
+            },
+            PhotoUrls = new string[] 
+            { 
+                "https://images.pexels.com/photos/356378/pexels-photo-356378.jpeg?auto=format%2Ccompress&cs=tinysrgb&dpr=2&h=750&w=1260" 
+            },
+            Status = "available"
+        });
+    }
+
+## Project 3
+In this tutorial we will test the the implementation by starting a kestrel server and accessing the implementation from a the test.
+
+Create a new test project
