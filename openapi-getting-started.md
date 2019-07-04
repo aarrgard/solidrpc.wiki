@@ -78,9 +78,9 @@ Remove the Class1.cs file since we do not need it
 
 Create a new folder named "Services" and put three classes there.
 
- * Pet.cs
- * Store.cs
- * User.cs
+ * PetImpl.cs
+ * StoreImpl.cs
+ * UserImpl.cs
 
 ![openapi-getting-started-project-2-2.png](openapi-getting-started-project-2-2.png)
 
@@ -89,13 +89,13 @@ Add a reference to the Petstore.Contracts project
 ![openapi-getting-started-project-2-3.png](openapi-getting-started-project-2-3.png)
 ![openapi-getting-started-project-2-4.png](openapi-getting-started-project-2-4.png)
 
-Let each of the classes Pet, Store and User implement theire respective contracts
+Let each of the classes PetImpl, StoreImpl and UserImpl implement theire respective contracts
 
     using Petstore.Contracts.Services;
     
     namespace Petstore.Implementation.Services
     {
-        public class Pet : IPet
+        public class Petimpl : IPet
         {
         }
     }
