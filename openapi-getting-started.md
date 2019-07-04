@@ -137,3 +137,14 @@ In this tutorial we will only be implementing the _GetPetById_ method. Locate it
 In this tutorial we will test the the implementation by starting a kestrel server and accessing the implementation from a the test.
 
 Create a new test project
+![openapi-getting-started-project-3-1.png](openapi-getting-started-project-3-1.png)
+
+Add references to the contracts and implementation
+![openapi-getting-started-project-3-2.png](openapi-getting-started-project-3-2.png)
+
+Add reference to the following nuget packages:
+ * Microsoft.AspNetCore.Server.Kestrel - (2.2.0)
+ * SolidRpc.OpenApi.AspNetCore - (1.0.0-rc1)
+ * SolidRpc.OpenApi.Proxy - (1.0.0-rc1)
+ * SolidProxy.MicrosoftDI - (1.0.0-rc1)
+ * SolidProxy.GeneratorCastle - (1.0.0-rc1)
