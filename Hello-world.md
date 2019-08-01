@@ -54,9 +54,9 @@ Add a reference to the SolidRpc.Abstractions nuget package. Make sure that the p
 
 Since the SolidRpc.Abstractions package references the Microsoft Dependency Injection abstractions we can add some support functions for adding our services:
 
-    using Microsoft.Extensions.DependencyInjection;
+    using HelloWorld;
 
-    namespace HelloWorld
+    namespace Microsoft.Extensions.DependencyInjection
     {
         public static class IServiceCollectionExtensions
         {
@@ -75,4 +75,52 @@ Now you´re done.
 ## Host the project in a ASP.NET Core Web Application
 
 Create a new _ASP.NET Core Web Application_ project.
+
 ![Hello-World-2-1.png](Hello-World-2-1.png)
+![Hello-World-2-2.png](Hello-World-2-2.png)
+
+### Add references
+
+Add a reference to the "HelloWorld" project.
+Add a reference to the "SolidProxy.GeneratorCastle" nuget package.
+Add a reference to the "SolidRpc.OpenApi.AspNetCore" nuget package.
+Add a reference to the "SolidRpc.OpenApi.SwaggerUI" nuget package.
+
+Now the project file should look something like this:
+
+    <Project Sdk="Microsoft.NET.Sdk.Web">
+
+      <PropertyGroup>
+        <TargetFramework>netcoreapp2.2</TargetFramework>
+        <AspNetCoreHostingModel>InProcess</AspNetCoreHostingModel>
+      </PropertyGroup>
+
+      <ItemGroup>
+        <PackageReference Include="Microsoft.AspNetCore.App" />
+        <PackageReference Include="Microsoft.AspNetCore.Razor.Design" Version="2.2.0" PrivateAssets="All" />
+        <PackageReference Include="SolidProxy.GeneratorCastle" Version="1.0.0-build028" />
+        <PackageReference Include="SolidRpc.OpenApi.AspNetCore" Version="1.0.0-build033" />
+        <PackageReference Include="SolidRpc.OpenApi.SwaggerUI" Version="1.0.0-build013" />
+      </ItemGroup>
+
+      <ItemGroup>
+        <ProjectReference Include="..\HelloWorld\HelloWorld.csproj" />
+      </ItemGroup>
+
+    </Project>
+
+### Configure services and application
+
+In the _Startup.cs_ file modify the _ConfigureServices_ method by adding the following code:
+
+    services.AddHelloWorld();
+    services.AddSolidRpcSwaggerUI();
+
+In the _Startup.cs_ file modify the _Configure_ method by adding the following code:
+
+    app.UseSolidRpcProxies();
+
+
+### Start the webproject
+Mark the HelloWorldWeb project as default. Then hit F5.
+
