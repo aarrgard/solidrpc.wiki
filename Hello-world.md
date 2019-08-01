@@ -125,7 +125,22 @@ In the _Startup.cs_ file modify the _Configure_ method by adding the following c
 
     app.UseSolidRpcProxies();
 
+Place the code snippet above this code(or remove the code below):
+
+    app.Run(async (context) =>
+    {
+        await context.Response.WriteAsync("Hello World!");
+    });
+
+Otherwise you will always see "Hello World"
+
 
 ### Start the webproject
 Mark the HelloWorldWeb project as default. Then hit F5.
+
+You should now see "Hello World" or 404 in your browser.
+
+Navigate to "/SolidRpc/OpenApi/SwaggerUI/Services/ISwaggerUI/GetIndexHtml"
+
+Execute the method by using the swagger UI.
 
