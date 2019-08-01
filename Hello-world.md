@@ -44,11 +44,11 @@ Add a reference to the SolidRpc.Abstractions nuget package. Make sure that the p
 
       <PropertyGroup>
         <TargetFramework>netstandard2.0</TargetFramework>
-        <GenerateDocumentationFile>true</GenerateDocumentationFile>
+        <DocumentationFile>$(AssemblyName).xml</DocumentationFile>
       </PropertyGroup>
 
       <ItemGroup>
-        <EmbeddedResource Include="SolidRpc.OpenApi.Generator.xml" />
+        <EmbeddedResource Include="$(AssemblyName).xml" />
       </ItemGroup>
 
       <ItemGroup>
