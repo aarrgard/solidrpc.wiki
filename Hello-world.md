@@ -18,7 +18,7 @@ IHelloWorld.cs
     {
         public interface IHelloWorld
         {
-            Task<string> WriteHello(CancellationToken cancellationToken);
+            Task<string> WriteHello(CancellationToken cancellationToken = default(CancellationToken));
         }
     }
 
@@ -44,7 +44,12 @@ Add a reference to the SolidRpc.Abstractions nuget package. Make sure that the p
 
       <PropertyGroup>
         <TargetFramework>netstandard2.0</TargetFramework>
+        <GenerateDocumentationFile>true</GenerateDocumentationFile>
       </PropertyGroup>
+
+      <ItemGroup>
+        <EmbeddedResource Include="SolidRpc.OpenApi.Generator.xml" />
+      </ItemGroup>
 
       <ItemGroup>
         <PackageReference Include="SolidRpc.Abstractions" Version="1.0.0-build013" />
