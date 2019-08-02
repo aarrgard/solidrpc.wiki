@@ -86,10 +86,10 @@ Create a new _ASP.NET Core Web Application_ project.
 
 ### Add references
 
-Add a reference to the "HelloWorld" project.
-Add a reference to the "SolidProxy.GeneratorCastle" nuget package.
-Add a reference to the "SolidRpc.OpenApi.AspNetCore" nuget package.
-Add a reference to the "SolidRpc.OpenApi.SwaggerUI" nuget package.
+* Add a reference to the "HelloWorld" project.
+* Add a reference to the "SolidProxy.GeneratorCastle" nuget package.
+* Add a reference to the "SolidRpc.OpenApi.AspNetCore" nuget package.
+* Add a reference to the "SolidRpc.OpenApi.SwaggerUI" nuget package.
 
 Now the project file should look something like this:
 
@@ -118,6 +118,7 @@ Now the project file should look something like this:
 
 In the _Startup.cs_ file modify the _ConfigureServices_ method by adding the following code:
 
+    services.GetSolidConfigurationBuilder().SetGenerator<SolidProxy.GeneratorCastle.SolidProxyCastleGenerator>();
     services.AddHelloWorld();
     services.AddSolidRpcSwaggerUI();
 
